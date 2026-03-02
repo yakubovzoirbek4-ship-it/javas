@@ -1,0 +1,220 @@
+.container{
+    margin-left: 60px;
+    
+}
+
+
+.Wrap{
+    width: 2000px;
+    height: 6300px;
+    background: rgb(210, 211, 213);
+}
+.heyder_content{
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+.tochka{
+    display: none;
+}
+
+.eer{
+    margin-left: 120px;
+}
+/* .imgg3{
+    
+} */
+.heydermi{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    gap: 600px;
+}
+.hayderhh h1{
+    font-size: 70px;
+}
+.hayderhh span{
+    font-size: 30px;
+}
+.hayderhh p{
+    padding-left: 170px;
+ margin-bottom:  100px;
+}
+.header_hallo{
+  padding-left: 550px;
+}
+.header_hallo h1{
+    color: rgb(7, 7, 7);
+    font-size: 60px;
+    padding-left: 250px;
+}
+.header_hallo h2{
+    font-size: 50px;
+    color: rgb(110, 113, 113);
+}
+.hero_content{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    gap: 430px;
+}
+.hero_content h2{
+    font-size: 30px;
+}
+.hero_content p{
+    font-size: 30px;
+
+}
+.work h1{
+    font-size: 60px;
+    padding-left: 550px;
+}
+.workpi{
+    padding-left: 270px;
+}
+.work p{
+    font-size: 25px;
+    color: rgb(119, 121, 123);
+    padding-left: 530px;
+}
+.workli{
+   padding-left: 700px;
+}
+.hero_hallo h1{
+    font-size: 60px;
+    padding-left: 600px;
+   margin-top: 300px;
+}
+.hero_hallo img{
+    padding-left: 250px;
+
+}
+.heroo{
+    padding-bottom: 100px;
+    
+}
+.footer_conter {
+  margin-top: 300px;
+}
+.footer_conter h1{
+    padding-left: 800px;
+    font-size: 50px;
+}
+.hhi{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+.footer_content{
+ width: 1870px;
+ height: 450px;
+ background: beige;
+ margin-top:     200px;
+}
+.footer_content {
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    padding-top: 50px;
+}
+.privet{
+    width: 1870px;
+    height: 80px;
+    background: rgb(251, 247, 247);
+}
+.footer_img{
+    display: flex;
+    justify-content: center;
+    gap: 1000px;
+    padding-top: 30px;
+}
+.madrit{
+    width: 1870px;
+    height: 50px;
+    background: rgb(179, 183, 183);
+
+}
+.madrit img{
+  padding-left: 900px;
+  padding-top: 10px
+  
+}
+.madrit span{
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+@media screen and (max-width:660px) {
+     .heyder_content h2{
+        display: none;
+     }
+     /* .tochka{
+        display: flex;
+        font-size: 60px;
+        color: black;
+        margin-left: 100px;
+     } */
+}
+@media screen and (max-width:660px) {
+    .imgg3{
+        display: none;
+    }
+    .hayderhh{
+        margin-right: 1300px;
+    }
+}
+@media screen and (max-width:660px) {
+  .header_hallo h1{
+    font-size: 20px;
+    margin-right: 500px;
+  }  
+  .header_hallo h2{
+    font-size: 20px;
+    margin-right: 800px;
+  }
+
+}
+@media screen and (max-width:660px) {
+    .hero_content{
+      display: flex;
+      flex-direction: column;
+    }
+    .haloo{
+        width: 400px;
+    }
+    .hero_content p{
+        font-size: 25px;
+    }
+    .salam{
+       margin-bottom:  90px;
+    }
+}
+@media screen and (max-width:660px) {
+    .workpi {
+     width: 100px;
+    }
+    /* .work {
+        display: flex;
+        flex-direction: column;
+    } */
+     
+}
+@media screen and (max-width:660px) {
+    /* .hero_hallo{
+     display: flex;
+     flex-direction: column;
+    } */
+    .hero_hallo img {
+        width: 500px;
+        margin-right: 200px;
+    }
+    .hero_hallo h1 {
+        font-size: 20px;
+        margin-right: 200px;
+    }
+}
+ @media screen and (max-width:660px) {
+    .footer_conter{
+     display: flex;
+     flex-direction: column;
+    }
+ }
